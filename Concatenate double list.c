@@ -9,7 +9,7 @@ struct node* concatenate(struct node *first, struct node *second)
 {
 
     if(first==NULL)
-       return first;
+       return second;
 
     struct node *cur = first;
 
@@ -31,7 +31,7 @@ void printList(struct node *head)
         printf("%d", temp->id);
         temp = temp->next;
     }
-    printf("NULL");
+
 }
 
 int main()
@@ -57,12 +57,12 @@ int main()
     printf("List A\n");
     printList(a);
 
-    printf("List D\n");
+    printf("\nList D\n");
     printList(d);
 
     struct node *results = concatenate(a,d);
 
-    printf("The result is\n");
+    printf("\nThe result is\n");
     printList(results);
     return 0;
 }
